@@ -92,11 +92,11 @@ I build robots that see and fly on their own — and take perception models from
 ### Recently active
 
 <!-- REPOS:START -->
+- [**roadsight**](https://github.com/akash-bappy/roadsight) <sub>HTML · updated Dec 2026</sub>
+- [**bisg_isaac**](https://github.com/akash-bappy/bisg_isaac) <sub>Python · updated Dec 2026</sub>
 - [**raptor**](https://github.com/akash-bappy/raptor) — RAPTOR: Real-time Autonomous Patrol for Tactical Operation & Reconnaissance. Hardware record of the real drone behind the bisg_isaac digital twin. <sub>JavaScript · updated Dec 2026</sub>
 - [**polesight**](https://github.com/akash-bappy/polesight) <sub>HTML · updated Dec 2026</sub>
 - [**kinetix**](https://github.com/akash-bappy/kinetix) <sub>Python · updated Dec 2026</sub>
-- [**bisg_isaac**](https://github.com/akash-bappy/bisg_isaac) <sub>Python · updated Dec 2026</sub>
-- [**ultrahack2026**](https://github.com/akash-bappy/ultrahack2026) <sub>Python · updated Nov 2026</sub>
 <!-- REPOS:END -->
 
 <sub>Updated daily by a GitHub Action.</sub>
