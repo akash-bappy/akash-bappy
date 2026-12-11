@@ -3,7 +3,7 @@ with the most recently pushed public repos. Run by .github/workflows/update-read
 import json, os, re, urllib.request
 from datetime import datetime
 
-USER = os.environ.get("GH_USER", "akashshingha850")
+USER = os.environ.get("GH_USER", "akash-bappy")
 HIDE = {USER, f"{USER}.github.io"}
 COUNT = 5
 
